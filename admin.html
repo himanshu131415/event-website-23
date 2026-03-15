@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Admin Panel</title>
+</head>
+
+<body>
+
+<h1>Add Event</h1>
+
+<input type="text" id="eventName" placeholder="Event Name"><br><br>
+
+<input type="text" id="location" placeholder="Location"><br><br>
+
+<button onclick="addEvent()">Add Event</button>
+
+<ul id="eventList"></ul>
+
+<script>
+
+function addEvent(){
+
+let event = document.getElementById("eventName").value
+let location = document.getElementById("location").value
+
+let li = document.createElement("li")
+
+li.innerText = event + " - " + location
+
+document.getElementById("eventList").appendChild(li)
+
+}
+
+</script>
+
+</body>
+
+</html>DJ Night
+Bangalore

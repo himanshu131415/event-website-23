@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Ticket Booking</title>
+</head>
+
+<body>
+
+<h1>Ticket Booking</h1>
+
+<input type="text" id="name" placeholder="Your Name"><br><br>
+
+<input type="number" id="tickets" placeholder="Number of Tickets"><br><br>
+
+<button onclick="confirmBooking()">Confirm Booking</button>
+
+<h2 id="ticket"></h2>
+
+<script>
+
+function confirmBooking(){
+
+let name = document.getElementById("name").value
+let tickets = document.getElementById("tickets").value
+
+let ticketID = "TICKET-" + Math.floor(Math.random()*100000)
+
+document.getElementById("ticket").innerText =
+"Booking Confirmed 🎉 Ticket ID: " + ticketID
+
+}
+
+</script>
+
+</body>
+
+</html><br><br>
+
+<a href="upi://pay?pa=yourupiid@upi&pn=EventTicket&am=299&cu=INR">
+
+<button>Pay ₹299</button>
+
+</a>yourupiid@upi
